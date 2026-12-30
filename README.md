@@ -1,1 +1,1 @@
-# PapelLab---E-commerce-QA-Sandbox
+# PapelLab E-commerce (QA-Sandbox)
